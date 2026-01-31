@@ -11,10 +11,10 @@ const SaturnGroup = ({ onSelect, elapsed, isPaused }) => {
   useFrame((state, delta) => {
     if (isPaused) return;
 
-    const  angle = elapsed * 0.3; // Adjust speed as needed
-    groupRef.current.position.x = Math.cos(angle) * 16; // Distance from the sun
+    const  angle = elapsed * 0.3;
+    groupRef.current.position.x = Math.cos(angle) * 16;
     groupRef.current.position.z = Math.sin(angle) * 16;
-    groupRef.current.rotation.y += delta * 0.8; // Saturn's own rotation
+    groupRef.current.rotation.y += delta * 0.8; 
   });
 
   return (

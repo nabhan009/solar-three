@@ -12,7 +12,7 @@ export default function Planet({
 }) {
   const meshRef = useRef();
 
-  // load texture
+
   const texture = useTexture(`/textures/${name.toLowerCase()}.jpg`);
 
   useFrame((state) => {
